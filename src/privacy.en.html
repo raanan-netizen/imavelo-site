@@ -6,7 +6,7 @@
 <h2>In short</h2>
 <ul>
 <li>Your parking locations, cars and event log are stored <strong>only on your phone</strong>, in ParkLast’s private storage.</li>
-<li>Location is read <strong>only when your phone disconnects from a car you chose</strong> (or when you tap a “save” notification). No tracking while driving, no route history.</li>
+<li>Location is read <strong>only when your phone disconnects from a car you chose, or when that car’s hands-free Bluetooth connection ends</strong> (usually a few seconds before the full disconnection, although the full disconnection does not always follow), or when you tap a “save” notification. No tracking while driving, no route history.</li>
 <li>No ads, no analytics, no crash-reporting services, no advertising ID, no account.</li>
 <li>Subscriptions are paid through Google Play. RevenueCat verifies purchases; it never receives your location, cars or log.</li>
 </ul>
@@ -30,9 +30,9 @@
 
 <h2>3. Location</h2>
 <ul>
-<li><strong>When.</strong> Only when your phone disconnects from one of your selected cars, or when you tap a “save now” notification within a few minutes of parking.</li>
+<li><strong>When.</strong> Only when your phone disconnects from one of your selected cars; when that car’s hands-free Bluetooth connection (call audio) ends, even if the full disconnection does not follow; or when you tap a “save now” notification within a few minutes of parking.</li>
 <li><strong>In the background.</strong> If you allow location access “all the time”, ParkLast collects location data to save your parking spot even when the app is closed or not in use.</li>
-<li><strong>How.</strong> When the phone disconnects from the car, ParkLast takes location readings using the device’s location services for several seconds to determine and save the parking location as accurately as reception conditions allow.</li>
+<li><strong>How.</strong> When the phone disconnects from the car, ParkLast takes location readings using the device’s location services for several seconds to determine and save the parking location as accurately as reception conditions allow. For automatic saving, when the car’s hands-free Bluetooth connection (call audio) ends, the location readings may start at that moment, whether or not the full Bluetooth disconnection follows. Usually the full disconnection comes a few seconds later. In that case, a parking location is saved automatically only if the full disconnection from the same car follows within a few seconds. If it does not, for example because the phone stays connected to the car, the location readings are discarded and no parking location is saved. The event log records that the attempt took place (time and outcome, without coordinates). This condition applies only to readings started when the hands-free connection ends; saving from a “save now” notification does not depend on it.</li>
 <li><strong>Not done.</strong> No tracking while driving, no route history, no sending your location to us.</li>
 <li><strong>Google.</strong> Google Play services may process location data according to your phone’s “Google Location Accuracy” setting and Google’s privacy policy. ParkLast does not send your parking location to Google.</li>
 </ul>
@@ -40,7 +40,7 @@
 <h2>4. Bluetooth</h2>
 <ul>
 <li>With the “Nearby devices” permission, ParkLast reads the list of devices already paired with your phone (name, Bluetooth address and device type) so you can pick your car. Only the cars you pick are stored.</li>
-<li>Android tells ParkLast when a paired device connects or disconnects; ParkLast also checks which paired device is connected when you open the app.</li>
+<li>Android tells ParkLast when a paired device connects or disconnects, <strong>including when a car’s hands-free Bluetooth connection (call audio) ends</strong>; ParkLast also checks which paired device is connected when you open the app.</li>
 <li>ParkLast does not scan for new devices, does not connect to any device, and does not read data from your car.</li>
 </ul>
 
